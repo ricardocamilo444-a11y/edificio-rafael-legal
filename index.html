@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edificio Rafael · Administración</title>
+<meta name="description" content="Administración del Edificio Rafael: apartaestudios y locales comerciales en la colonia San Gonzalo, Salamanca, Guanajuato.">
+<style>
+  :root {
+    --terracota: #A64B22;
+    --cafe: #2B1E17;
+    --crema: #F6EFE4;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--crema);
+    color: var(--cafe);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  main {
+    flex: 1;
+    width: 100%;
+    max-width: 44rem;
+    margin: 0 auto;
+    padding: 4rem 1.5rem 3rem;
+  }
+  .marca {
+    font-size: 0.78rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--terracota);
+    font-weight: 600;
+    margin: 0 0 0.75rem;
+  }
+  h1 {
+    font-size: clamp(1.9rem, 6vw, 2.6rem);
+    line-height: 1.15;
+    margin: 0 0 1.25rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+  .regla {
+    width: 4rem;
+    height: 3px;
+    background: var(--terracota);
+    border: 0;
+    margin: 0 0 1.75rem;
+  }
+  .entrada {
+    font-size: 1.1rem;
+    margin: 0 0 2.5rem;
+    max-width: 36rem;
+  }
+  .contacto {
+    background: #fff;
+    border-left: 4px solid var(--terracota);
+    padding: 1.25rem 1.5rem;
+    border-radius: 2px;
+  }
+  .contacto .rotulo {
+    font-size: 0.78rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--terracota);
+    font-weight: 600;
+    display: block;
+    margin-bottom: 0.3rem;
+  }
+  .numero {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    display: block;
+  }
+  .numero a { color: var(--cafe); text-decoration: none; }
+  .numero a:hover, .numero a:focus { text-decoration: underline; }
+  .horario { font-size: 0.95rem; margin: 0.4rem 0 0; opacity: 0.8; }
+  footer {
+    border-top: 1px solid rgba(43, 30, 23, 0.12);
+    padding: 1.5rem;
+    text-align: center;
+    font-size: 0.9rem;
+  }
+  footer a { color: var(--terracota); }
+  @media (max-width: 480px) {
+    main { padding-top: 2.5rem; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <p class="marca">Salamanca, Guanajuato</p>
+  <h1>Edificio Rafael<br>Administración</h1>
+  <hr class="regla">
+
+  <p class="entrada">
+    Renta de apartaestudios amueblados y locales comerciales en la colonia
+    San Gonzalo, Salamanca, Guanajuato.
+  </p>
+
+  <div class="contacto">
+    <span class="rotulo">Informes</span>
+    <span class="numero"><a href="tel:+524621468811">462 146 8811</a></span>
+    <p class="horario">Atención de 8:00 a 20:00</p>
+  </div>
+</main>
+
+<footer>
+  <a href="privacidad.html">Política de privacidad</a>
+</footer>
+</body>
+</html>
